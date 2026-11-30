@@ -1,7 +1,8 @@
-Link check: 2026-11-29T11:07:37+00:00
+Link check: 2026-11-30T12:29:55+00:00
 404/410 or 0 = probably broken. 403/429 = the site may just block this robot.
 
 0  https://fa.wikifeqh.ir/شکرآب_(تهران)
 404  https://hqhvxuglyhadvspdnfng.supabase.co
 0  https://ticka.ir
+0  https://www.pateh.com/blog/noushabad-underground-city/
 Database ping: OK
