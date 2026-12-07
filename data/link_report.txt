@@ -1,9 +1,7 @@
-Link check: 2026-12-06T11:01:36+00:00
+Link check: 2026-12-07T12:15:49+00:00
 404/410 or 0 = probably broken. 403/429 = the site may just block this robot.
 
 0  https://fa.wikifeqh.ir/شکرآب_(تهران)
 0  https://hqhvxuglyhadvspdnfng.supabase.co
-500  https://lastsecond.ir/blog/10596-best-entertainments-in-tehran
 0  https://ticka.ir
-0  https://www.undergroundcity.ir/
 Database ping FAILED: <urlopen error [Errno -2] Name or service not known>
