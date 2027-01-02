@@ -1,7 +1,17 @@
-Link check: 2027-01-01T10:24:18+00:00
+Link check: 2027-01-02T09:41:54+00:00
 404/410 or 0 = probably broken. 403/429 = the site may just block this robot.
 
+0  https://blog.shab.ir/%D8%A7%D9%85%D8%A7%DA%A9%D9%86-%D8%AF%DB%8C%D8%AF%D9%86%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86/
+504  https://cinematicket.org
 0  https://fa.wikifeqh.ir/شکرآب_(تهران)
 0  https://hqhvxuglyhadvspdnfng.supabase.co
+0  https://nabzgheymat.ir/%DA%A9%D9%86%D8%B3%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%B1-%DB%B1%DB%B4%DB%B0%DB%B5-%E2%94%82-%D9%BE%D8%A7%DB%8C%DB%8C%D8%B2-%D8%A8%D8%A7-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B1%D8%B3%D8%AA/
+0  https://qomgardi.com/qom-qahan-valley/
+0  https://reiseniran.de/fa/%D9%85%D8%B1%DA%A9%D8%B2-%D8%B9%D9%84%D9%88%D9%85-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86/
+0  https://reiseniran.de/fa/%D9%85%D9%88%D8%B2%D9%87-%D8%B9%D9%84%D9%88%D9%85-%D9%88-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86/
 0  https://ticka.ir
+0  https://tosebrand.ir/%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A8%D8%AE%D8%B4-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%D8%B5%D8%AD%D9%86%D9%87/
+0  https://www.destinationiran.com/fa/%D8%AF%D8%B1%DB%8C%D8%A7%DA%86%D9%87-%D9%86%D9%85%DA%A9-%D8%AD%D9%88%D8%B6-%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%B3%D9%81%D8%B1%D9%85%D8%A7%D8%B1%DA%A9%D8%AA.htm
+0  https://www.mehrparvaz.com/blog/61588/%D8%AA%D9%86%DA%AF%D9%87-%D9%82%D8%A7%D9%87%D8%A7%D9%86-%D9%82%D9%85-%D9%88-%D8%AC%D8%A7%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D9%86
+0  https://www.undergroundcity.ir/
 Database ping FAILED: <urlopen error [Errno -2] Name or service not known>
